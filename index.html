@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Carte de personnage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main id="carte" class="carte">
+        <img id="portrait" src="images/chevalier.png" alt="Portrait d'un chevalier">
+
+        <h1 id="nom">Léo</h1>
+        <p id="niveau">Niveau 1</p>
+        <p id="description">Un jeune héros courageux.</p>
+
+        <div class="barre">
+            <div id="vie" class="vie"></div>
+        </div>
+        <p id="pv">100 / 100 PV</p>
+
+        <div class="boutons">
+            <button id="attaquer">Attaquer</button>
+            <button id="soigner">Soigner</button>
+            <button id="nuit">Mode nuit</button>
+            <button id="bouton-secret">Profil secret</button>
+        </div>
+
+        <section id="secret" class="cache">
+            <h2>Profil secret</h2>
+            <p>Point faible : les araignées.</p>
+            <a id="lien" href="https://fr.wikipedia.org/wiki/Jeu_vid%C3%A9o">En savoir plus</a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
